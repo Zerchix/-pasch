@@ -1,0 +1,7 @@
+text = input("Введите произвольный текст: ")
+word = input("Введите слово для поиска: ")
+count = text.count(word)
+index = text.find(word)
+print(f"Количество вхождений: {count}")
+print(f"Индекс первого вхождения: {index}")
+print(f"Текст без слова: {text.replace(word, '')}")
